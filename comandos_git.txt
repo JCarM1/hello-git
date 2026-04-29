@@ -23,3 +23,11 @@ git stash list:Lista de stash's pendientes
 git stash pop:Recuperar los cambios que se guardaron en un stash
 git stash drop:Borrar los cambios guardados y volver a la anterior version
 git branch -d (Nombre de la rama que se quiera borrar):Borra la rama del flujo principal, aunque internamente se pueda seguir accediendo a ella
+git remote add origin:emparejar un repositorio local con uno remoto en github
+git push -u origin (rama que queremos pushear y subir cambios, normalmente main):Subir los cambios a Github
+git push:Versión acortada, solo funciona si ya está sincronizado con algún proyecto remoto
+git fetch:Descargar el historial sin los cambios
+git pull:Descargar el historial y los cambios
+        ->>git pull origin (rama que normalmente queramos traernos,suele ser main):Usarlo primero para evitar errores
+        -->git config pull.rebase false:Mecanismo de merge para traernos los cambios y así pullear correctamente
+git clone (url para clonar que nos ofrece Github):Clonar un proyecto de github actualizado con una url
