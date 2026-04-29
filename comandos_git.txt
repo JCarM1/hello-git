@@ -1,0 +1,25 @@
+git init: Inicializar contexto de git
+git branch -m (Nombre de la rama que queremos utilizar):Cambiar de rama
+git status:Estado de git, con ficheros con cambios o listos para committear
+git add (Nombre del fichero, o . para añadirlos todos):Añadir el fichero o ficheros para committear
+git commit -m ("Añadir mensaje"):Confirmar cambios y añadir un mensaje informativo
+git log:Ver los commits realizados con su respectivo hash
+git checkout (nombre del fichero que deseamos cancelar cambios):Permite volver antes de cualquier modificación actual en el fichero especificado
+git reset:Similar a checkout,pero sin especificar ficheros
+git alias -> git config --global alias.(nombre del alias) "(comando que queramos simplificar)":Permite simplificar
+    comandos dándole un nombre personalizado a nuestro antojo.Ej para simplificar la visualización de commits: git config --global alias.tree "log --graph --decorate --all --oneline"
+git diff: Mostrar una serie de cambios en los distintos ficheros que se hayan modificado sin haber añadido cambios
+git reflog:Un log con mayor información 
+git reset hard (id de la rama a la que queremos volver):Un reset para volver a un commit específico
+git tag (nombre del tag):Añadir un nombre al punto en el que estamos trabajando, nos sirve como un id más visual y más cómodo para trabajar
+git tag:Listado de tags de mi proyecto
+git branch (Nombre de la rama que queramos crear):Crear una nueva rama
+git switch (Nombre de la rama a la que queramos apuntar):Cambiar a una rama específica
+git merge (Nombre de la rama que queramos mergear):Permite fusionar de una rama a otra, sin embargo la rama copiada no sabe que la han fusionado 
+    -->En caso de conflicto, el editor de texto añadirá que cambios están causándolo y la rama desde donde se están introduciendo
+    -->Al resolver, realizar su add y commit respectivo 
+git stash:Commit temporal que solo afecta en local en la rama actual
+git stash list:Lista de stash's pendientes
+git stash pop:Recuperar los cambios que se guardaron en un stash
+git stash drop:Borrar los cambios guardados y volver a la anterior version
+git branch -d (Nombre de la rama que se quiera borrar):Borra la rama del flujo principal, aunque internamente se pueda seguir accediendo a ella
